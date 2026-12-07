@@ -1,7 +1,5 @@
 # Arian Moeini
 
-I work on interactive software across audio, visualization, and generative interfaces. I'm especially interested in tools that connect computation with design.
-
 ## Merged open-source contributions
 
 | Project | Contribution |
@@ -13,8 +11,3 @@ I work on interactive software across audio, visualization, and generative inter
 | [Vidstack Player](https://github.com/vidstack/player) | [Fixed Opus audio source detection](https://github.com/vidstack/player/pull/1865) when the format is identified by file extension. |
 | [dotLottie Web](https://github.com/LottieFiles/dotlottie-web) | [Prevented duplicate initial animation loads](https://github.com/LottieFiles/dotlottie-web/pull/977) in its React players, with a browser regression test. |
 
-## Current interests
-
-- Generative UI and agent interfaces
-- Computational design and geometry
-- Audio and data visualization
